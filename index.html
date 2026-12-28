@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luanven Tech - Flight Navigator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Concert+One&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/dseg@0.46.0/css/dseg.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="cycle-morning">
+  <header id="main-header">
+    <div class="header-inner">
+      <div class="header-top-bar">
+        <span id="site-brand" class="brand-badge">Luanven Tech - Custom Navigator</span>
+        <div class="header-badges">
+          <span id="aircraft-badge" class="aircraft-badge" title="Favorite Aircraft">✈ Boeing</span>
+          <button id="creator" type="button">See Details</button>
+        </div>
+      </div>
+
+      <div class="header-hero">
+        <div class="header-greeting">
+          <h1 id="title">Good Morning, User!</h1>
+          <p id="cycle-subtitle" class="cycle-subtitle">Morning Departure • Sunrise Horizon</p>
+        </div>
+        <figure class="header-aircraft-card">
+          <img
+            id="header-aircraft-img"
+            src="Boeing Aircrafts.jpg"
+            alt="Favorite aircraft: Boeing"
+          >
+          <figcaption id="header-aircraft-caption">Boeing</figcaption>
+        </figure>
+      </div>
+    </div>
+  </header>
+
+  <main class="dashboard-container">
+    <!-- Real-time Clock & Date -->
+    <section id="DigitalCalendar" aria-label="Real-time clock and date">
+      <h2 id="hours">00:00:00</h2>
+      <p id="today">Loading date...</p>
+    </section>
+
+    <!-- Search Bars (Google & YouTube with required inputs) -->
+    <section class="search-section" aria-label="Web and Video Search">
+      <form class="search-card" action="https://www.google.com/search" method="get" target="_blank">
+        <label for="google-input" class="search-label">
+          <span class="search-icon">G</span> Google Search
+        </label>
+        <div class="search-input-group">
+          <input
+            type="search"
+            id="google-input"
+            name="q"
+            placeholder="Search on Google..."
+            required
+            autocomplete="off"
+          >
+          <button type="submit" class="search-btn google-btn">Search</button>
+        </div>
+      </form>
+
+      <form class="search-card" action="https://www.youtube.com/results" method="get" target="_blank">
+        <label for="youtube-input" class="search-label">
+          <span class="search-icon yt-icon">▶</span> YouTube Search
+        </label>
+        <div class="search-input-group">
+          <input
+            type="search"
+            id="youtube-input"
+            name="search_query"
+            placeholder="Search on YouTube..."
+            required
+            autocomplete="off"
+          >
+          <button type="submit" class="search-btn youtube-btn">Search</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Clean Aviation-Themed Navigation Grid -->
+    <section class="nav-grid" id="nav-grid" aria-label="Quick Links Navigation">
+      <nav class="nav-subbody" id="searches" data-category="Searches">
+        <h2 class="nav-title">Searches</h2>
+        <div class="nav-links">
+          <a href="https://developer.mozilla.org" target="_blank" rel="noopener noreferrer" id="MozillaMDN" class="nav-link">
+            <img class="link-logo" src="https://www.google.com/s2/favicons?domain=developer.mozilla.org&sz=64" alt="MDN logo">
+            <span>Mozilla MDN</span>
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" id="github" class="nav-link">
+            <img class="link-logo" src="https://www.google.com/s2/favicons?domain=github.com&sz=64" alt="GitHub logo">
+            <span>GitHub</span>
+          </a>
+          <a href="https://google.com" target="_blank" rel="noopener noreferrer" id="google" class="nav-link">
+            <img class="link-logo" src="https://www.google.com/s2/favicons?domain=google.com&sz=64" alt="Google logo">
+            <span>Google</span>
+          </a>
+        </div>
+      </nav>
+
+      <nav class="nav-subbody" id="AI" data-category="Artificial Intelligence">
+        <h2 class="nav-title">Artificial Intelligence</h2>
+        <div class="nav-links">
+          <a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer" id="gemini" class="nav-link">
+            <img class="link-logo" src="https://www.google.com/s2/favicons?domain=gemini.google.com&sz=64" alt="Gemini logo">
+            <span>Google Gemini</span>
+          </a>
+          <a href="https://chatgpt.com" target="_blank" rel="noopener noreferrer" id="ChatGPT" class="nav-link">
+            <img class="link-logo" src="https://www.google.com/s2/favicons?domain=chatgpt.com&sz=64" alt="ChatGPT logo">
+            <span>ChatGPT</span>
+          </a>
+        </div>
+      </nav>
+
+      <nav class="nav-subbody" id="English" data-category="English Lessons">
+        <h2 class="nav-title">English Lessons</h2>
+        <div class="nav-links">
+          <a href="https://duolingo.com" target="_blank" rel="noopener noreferrer" id="duolingo" class="nav-link">
+            <img class="link-logo" src="https://www.google.com/s2/favicons?domain=duolingo.com&sz=64" alt="Duolingo logo">
+            <span>Duolingo</span>
+          </a>
+          <a href="https://memrise.com" target="_blank" rel="noopener noreferrer" id="memrise" class="nav-link">
+            <img class="link-logo" src="https://www.google.com/s2/favicons?domain=memrise.com&sz=64" alt="Memrise logo">
+            <span>Memrise</span>
+          </a>
+        </div>
+      </nav>
+
+      <nav class="nav-subbody" id="Editors" data-category="Editors">
+        <h2 class="nav-title">Editors</h2>
+        <div class="nav-links">
+          <a href="https://canva.com" target="_blank" rel="noopener noreferrer" id="canva" class="nav-link">
+            <img class="link-logo" src="https://www.google.com/s2/favicons?domain=canva.com&sz=64" alt="Canva logo">
+            <span>Canva</span>
+          </a>
+        </div>
+      </nav>
+
+      <nav class="nav-subbody" id="CustomLinksNav" data-category="Custom Links">
+        <h2 class="nav-title" id="custom-nav-title">Custom Flight Links</h2>
+        <div class="nav-links" id="custom-links-list">
+          <p class="empty-links-hint" id="empty-links-hint">No custom links yet. Add one in Settings below.</p>
+        </div>
+      </nav>
+    </section>
+  </main>
+
+  <!-- Footer with Collapsible (<details>) Customization Settings -->
+  <footer id="site-footer">
+    <div class="footer-container">
+      <details class="settings-details">
+        <summary class="settings-summary">
+          <div class="summary-text">
+            <span class="summary-title">⚙ Flight Deck Settings</span>
+            <span class="summary-subtitle">Profile, aircraft, background &amp; custom links</span>
+          </div>
+          <span class="summary-chevron" aria-hidden="true">▾</span>
+        </summary>
+
+        <div class="settings-grid">
+          <!-- 1. User & Title Configuration -->
+          <section class="settings-card">
+            <h3>👤 Pilot Profile &amp; Title</h3>
+            <form id="profile-form" class="settings-form">
+              <div class="form-field">
+                <label for="username-input">User Name</label>
+                <input type="text" id="username-input" placeholder="Enter your name..." required maxlength="40">
+              </div>
+              <div class="form-field">
+                <label for="site-title-input">Navigator Title Name</label>
+                <input type="text" id="site-title-input" placeholder="e.g. Luanven Tech - Custom Navigator" required maxlength="60">
+              </div>
+              <button type="submit" class="btn-primary">Save Profile</button>
+            </form>
+          </section>
+
+          <!-- 2. Favorite Aircraft Configuration -->
+          <section class="settings-card">
+            <h3>✈ Favorite Aircraft</h3>
+            <p class="settings-desc">Select your favorite aircraft manufacturer:</p>
+            <div class="aircraft-selector" role="group" aria-label="Favorite Aircraft Manufacturer">
+              <button type="button" class="aircraft-btn" data-aircraft="Airbus">Airbus</button>
+              <button type="button" class="aircraft-btn" data-aircraft="Boeing">Boeing</button>
+              <button type="button" class="aircraft-btn" data-aircraft="Embraer">Embraer</button>
+              <button type="button" class="aircraft-btn" data-aircraft="Cessna">Cessna</button>
+            </div>
+            <p id="aircraft-status" class="status-note">Current fleet preference: <strong>Boeing</strong></p>
+          </section>
+
+          <!-- 3. Background Settings (Dynamic Gradient & Static) -->
+          <section class="settings-card">
+            <h3>🎨 Background Appearance</h3>
+            <div class="bg-mode-tabs">
+              <button type="button" class="mode-tab active" id="tab-dynamic">Dynamic Gradient</button>
+              <button type="button" class="mode-tab" id="tab-static">Static Background</button>
+            </div>
+
+            <div id="dynamic-bg-panel" class="bg-panel">
+              <p class="settings-desc">Choose a dynamic preset or custom colors:</p>
+              <div class="preset-buttons">
+                <button type="button" class="buttons-body bg-preset" data-bg-type="dynamic" data-preset="aviation">Aviation Horizon</button>
+                <button type="button" class="buttons-body bg-preset" data-bg-type="dynamic" data-preset="aurora">Aurora Night</button>
+                <button type="button" class="buttons-body bg-preset" data-bg-type="dynamic" data-preset="sunset">Sunset Approach</button>
+                <button type="button" class="buttons-body bg-preset" data-bg-type="dynamic" data-preset="purple">Purple Nebula</button>
+              </div>
+              <div class="custom-gradient-row">
+                <label>Color 1 <input type="color" id="grad-color-1" value="#0a192f"></label>
+                <label>Color 2 <input type="color" id="grad-color-2" value="#113c6b"></label>
+                <label>Color 3 <input type="color" id="grad-color-3" value="#0077b6"></label>
+                <button type="button" id="apply-custom-gradient" class="btn-secondary">Apply Gradient</button>
+              </div>
+            </div>
+
+            <div id="static-bg-panel" class="bg-panel hidden">
+              <p class="settings-desc">Choose a static theme or custom color:</p>
+              <div class="preset-buttons">
+                <button type="button" class="buttons-body static-preset" id="darkmode" data-color="#141414">Dark Mode</button>
+                <button type="button" class="buttons-body static-preset" id="bluemode" data-color="#010168">Blue Mode</button>
+                <button type="button" class="buttons-body static-preset" id="jsmode" data-color="#d4c817">JS Mode</button>
+                <button type="button" class="buttons-body static-preset" id="cockpitmode" data-color="#0b192c">Cockpit Navy</button>
+              </div>
+              <div class="custom-gradient-row">
+                <label>Static Color <input type="color" id="static-color-picker" value="#0b192c"></label>
+                <button type="button" id="apply-static-color" class="btn-secondary">Apply Static</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- 4. Custom Flight Links & Title Configuration -->
+          <section class="settings-card">
+            <h3>🔗 Custom Flight Links</h3>
+            <form id="custom-section-title-form" class="settings-form">
+              <div class="form-field">
+                <label for="custom-section-title-input">Section Title Name</label>
+                <div class="search-input-group">
+                  <input type="text" id="custom-section-title-input" placeholder="e.g. Custom Flight Links" required maxlength="40">
+                  <button type="submit" class="btn-secondary">Save Title</button>
+                </div>
+              </div>
+            </form>
+            <form id="add-link-form" class="settings-form">
+              <div class="form-field">
+                <label for="new-link-title">Link Title Name</label>
+                <input type="text" id="new-link-title" placeholder="e.g. FlightRadar24" required maxlength="35">
+              </div>
+              <div class="form-field">
+                <label for="new-link-url">Link URL</label>
+                <input type="url" id="new-link-url" placeholder="https://www.flightradar24.com" required>
+              </div>
+              <div class="form-field">
+                <label for="new-link-category">Navigation Section</label>
+                <select id="new-link-category">
+                  <option value="CustomLinksNav" id="custom-section-option">Custom Flight Links</option>
+                  <option value="searches">Searches</option>
+                  <option value="AI">Artificial Intelligence</option>
+                  <option value="English">English Lessons</option>
+                  <option value="Editors">Editors</option>
+                </select>
+              </div>
+              <button type="submit" class="btn-primary">Add Link</button>
+            </form>
+          </section>
+        </div>
+      </details>
+
+      <div class="footer-bottom">
+        <p id="footer-credit">Custom Aviation Navigator • Built by Luan Venancio</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
